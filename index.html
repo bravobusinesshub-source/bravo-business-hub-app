@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bravo Business Hub - Buti Botlhokwane</title>
+<style>body{font-family:Arial;margin:0;background:#fff5f5;color:#222}
+header{background:#e91e63;color:white;padding:25px;text-align:center}
+h1{margin:0} .box{padding:20px;max-width:700px;margin:auto}
+.card{background:white;border:2px solid #e91e63;border-radius:12px;padding:15px;margin:12px 0}
+button{background:#e91e63;color:white;border:0;padding:12px 20px;border-radius:8px;font-size:16px;width:100%}
+input{width:100%;padding:10px;margin:6px 0;border:1px solid #ccc;border-radius:8px}
+a{color:#e91e63;font-weight:bold}</style></head>
+<body>
+<header><h1>BRAVO BUSINESS HUB</h1><p>Buti Botlhokwane | Data Capturer & IT Technician</p>
+<p>📍 Schweizer-Reneke | Marist Brothers Linmeyer</p></header>
+<div class="box">
+<div class="card"><h2>💻 IT Services</h2><p>✅ Fix Slow Laptops - From R150<br>✅ Install Windows & Software<br>✅ Teach Computers to Students<br>✅ Data Capture & Excel</p><p>📞 <a href="tel:0679225651">067 922 5651</a><br>✉️ ramosebuti@gmail.com<br>🎵 TikTok: @ramose_buti</p></div>
+<div class="card"><h2>🚗 Data Capture Demo - Parent Car</h2><p>This is a demo of my work at Marist Brothers - no real data is saved.</p>
+<input id="parent" placeholder="Parent Name"><input id="car" placeholder="Car Make - e.g. Toyota Corolla"><input id="plate" placeholder="Number Plate"><button onclick="save()">Save Entry</button><p id="out"></p></div>
+<div class="card"><h2>👨🏾‍💻 About Buti</h2><p>Data Capturer at Marist Brothers Linmeyer. I capture data for cars of parents, manage CCTV, and front office support. After work, I run Bravo Business Hub in Schweizer-Reneke - fixing laptops and teaching tech.</p></div>
+</div><script>function save(){let p=document.getElementById('parent').value;let c=document.getElementById('car').value;let pl=document.getElementById('plate').value;if(!p||!c){document.getElementById('out').innerText='Please fill Parent and Car';return;}document.getElementById('out').innerText='✅ Saved: '+p+' - '+c+' - '+pl+' - Time: '+new Date().toLocaleTimeString();}</script>
+</body></html>
